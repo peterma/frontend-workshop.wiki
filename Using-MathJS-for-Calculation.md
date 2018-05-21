@@ -5,7 +5,7 @@ let val = 1.009
 let factor = 1000
 
 let result = val * factor;
-$("#resultWithoutMathJs").text(result);
+$("#withoutMathJs").text(result);
 
 math.config({number: 'BigNumber'});
 
